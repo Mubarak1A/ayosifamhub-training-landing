@@ -105,6 +105,15 @@ a {
   gap: 10px;
 }
 
+.brand-mark {
+  flex-shrink: 0;
+  filter: drop-shadow(1px 2px 2px rgba(0, 0, 0, 0.14));
+}
+
+.brand-mark--dark {
+  filter: drop-shadow(1px 2px 3px rgba(0, 0, 0, 0.25));
+}
+
 .brand-wordmark {
   font-family: 'Montserrat', 'Inter', sans-serif;
   font-size: 1.45rem;
