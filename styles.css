@@ -694,7 +694,9 @@ a {
 .footer-socials {
   display: flex;
   align-items: center;
-  gap: 18px;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
 }
 
 .social-link {
