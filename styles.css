@@ -794,21 +794,36 @@ a {
 }
 
 @media (max-width: 680px) {
+  .container {
+    padding-inline: 16px;
+  }
+
   .header-inner {
     padding-block: 14px;
+    gap: 10px;
   }
 
   .header-site-link {
     display: none;
   }
 
+  .brand-logo {
+    gap: 7px;
+  }
+
+  .brand-mark {
+    width: 40px;
+    height: auto;
+  }
+
   .brand-wordmark {
-    font-size: 1.25rem;
+    font-size: 1.18rem;
   }
 
   .btn-sm {
-    padding: 9px 15px;
-    font-size: 0.85rem;
+    padding: 8px 14px;
+    font-size: 0.82rem;
+    gap: 6px;
   }
 
   .hero {
