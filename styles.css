@@ -101,25 +101,41 @@ a {
 
 .brand-logo {
   display: inline-flex;
+  flex-direction: column;
   align-items: center;
-  gap: 10px;
+  gap: 4px;
+  text-align: center;
 }
 
 .brand-logo-img {
-  height: 58px;
+  height: 54px;
   width: auto;
   display: block;
 }
 
+.brand-subtext {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  line-height: 1.15;
+  color: #066224;
+  white-space: nowrap;
+}
+
 .brand-logo--footer {
   background-color: #ffffff;
-  padding: 8px 14px;
+  padding: 10px 16px;
   border-radius: 12px;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.16);
 }
 
 .brand-logo-img--footer {
-  height: 54px;
+  height: 48px;
+}
+
+.brand-subtext--footer {
+  font-size: 0.68rem;
 }
 
 .brand-wordmark {
@@ -820,11 +836,20 @@ a {
   }
 
   .brand-logo-img {
-    height: 46px;
+    height: 44px;
+  }
+
+  .brand-subtext {
+    font-size: 0.56rem;
+    letter-spacing: 0.015em;
   }
 
   .brand-logo-img--footer {
-    height: 48px;
+    height: 44px;
+  }
+
+  .brand-subtext--footer {
+    font-size: 0.64rem;
   }
 
   .btn-sm {
