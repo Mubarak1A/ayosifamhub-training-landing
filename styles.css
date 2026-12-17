@@ -257,7 +257,7 @@ a {
 }
 
 .hero-copy {
-  max-width: 660px;
+  max-width: 670px;
 }
 
 .eyebrow-pill {
@@ -268,13 +268,13 @@ a {
   border: 1.5px solid rgba(17, 78, 32, 0.18);
   color: var(--green-deep);
   font-family: 'Montserrat', 'Inter', sans-serif;
-  font-size: clamp(0.95rem, 1.75vw, 1.18rem);
+  font-size: clamp(0.88rem, 1.55vw, 1.08rem);
   font-weight: 800;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.01em;
   line-height: 1.25;
   padding: 10px 20px;
   border-radius: 999px;
-  margin-bottom: 20px;
+  margin-bottom: 18px;
   box-shadow: 0 6px 18px rgba(17, 78, 32, 0.1);
 }
 
@@ -288,28 +288,19 @@ a {
 }
 
 .hero-title {
-  margin: 0 0 14px;
+  margin: 0 0 16px;
   font-family: 'Montserrat', sans-serif;
-  font-size: clamp(2.35rem, 5vw, 3.55rem);
+  font-size: clamp(1.85rem, 3.6vw, 2.75rem);
   font-weight: 900;
-  line-height: 1.06;
+  line-height: 1.15;
   letter-spacing: -0.025em;
   color: var(--green-deep);
-  text-transform: uppercase;
-}
-
-.hero-theme {
-  margin: 0 0 10px;
-  max-width: 520px;
-  font-size: 1.05rem;
-  font-weight: 700;
-  color: #195f28;
 }
 
 .hero-subtitle {
   margin: 0 0 20px;
-  max-width: 490px;
-  font-size: 1.04rem;
+  max-width: 560px;
+  font-size: 1.02rem;
   line-height: 1.55;
   color: var(--text-dark);
 }
@@ -688,12 +679,11 @@ a {
 .cta-title {
   margin: 0 0 14px;
   font-family: 'Montserrat', sans-serif;
-  font-size: clamp(1.85rem, 3.8vw, 2.55rem);
+  font-size: clamp(1.65rem, 3.2vw, 2.25rem);
   font-weight: 900;
-  line-height: 1.14;
+  line-height: 1.18;
   letter-spacing: -0.02em;
   color: var(--green-deep);
-  text-transform: uppercase;
 }
 
 .cta-subtitle {
